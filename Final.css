@@ -1,0 +1,54 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-width: 320px;
+    min-height: 100vh;
+    margin: 0;
+    display: grid;
+    place-items: center;
+    background: #111312;
+    color: #e8e8df;
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+.countdown {
+    text-align: center;
+}
+
+h1 {
+    margin: 0 0 24px;
+    color: #9da69b;
+    font-size: clamp(1rem, 3vw, 1.25rem);
+    font-weight: 400;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+}
+
+.time {
+    font-family: "Courier New", monospace;
+    font-size: clamp(4rem, 18vw, 9rem);
+    font-variant-numeric: tabular-nums;
+    font-weight: 400;
+    letter-spacing: 0.04em;
+}
+
+.answer {
+    margin-top: 32px;
+}
+
+.answer.reveal {
+    animation: spin 1s linear infinite;
+    color: #ea52c2;
+    font-family: inherit;
+    font-size: clamp(1rem, 3vw, 1.25rem);
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
